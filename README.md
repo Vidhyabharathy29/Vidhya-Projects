@@ -17,7 +17,7 @@ Welcome to my GitHub project portfolio.
 ### 3. Stock Market Trend Prediction
 - Technologies: Python, Machine Learning
 - Repository:
-(Add the repository link if available)
+https://github.com/Vidhyabharathy29/Antigravity-capstone.git
 
 ### 4. Daily Wins Tracker
 - Repository:
