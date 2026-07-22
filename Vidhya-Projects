@@ -1,0 +1,16 @@
+# Expense Dashboard
+
+## Technologies
+- React
+- JavaScript
+- HTML
+- CSS
+
+## Description
+A web application to track daily income and expenses.
+
+## Features
+- Add income
+- Add expense
+- Category-wise analysis
+- Charts
